@@ -24,7 +24,7 @@
   <td>
     If non-null, this class will be used instead of
     <code>com.marklogic.ps.xqsync.Configuration</code>.
-    For details, see <a href="#Customization">Customization</a>.
+    For details, see [[Customization]].
   </td>
 </tr>
 
