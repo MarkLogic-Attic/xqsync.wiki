@@ -9,7 +9,7 @@
 ### Available properties:
 
 <table>
-<tr><th>Property</th><th>default value</th><th>notes</th></tr>
+<tr><th>Property</th><th>default</th><th>notes</th></tr>
 <tr>
   <td>ALLOW_EMPTY_METADATA</td>
   <td>false</td>
