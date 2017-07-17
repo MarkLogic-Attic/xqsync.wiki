@@ -398,7 +398,7 @@ local:lc(doc($URI))
 </tr>
 
 <tr>
-  <td>REPAIR_MULTIPLE_DOCUMENTS_PER_URI</td><td>false</td>
+  <td style="word-wrap:break-word">REPAIR_MULTIPLE_DOCUMENTS_PER_URI</td><td>false</td>
   <td>Normally not necessary, this property will cause XQSync
     to generate XQuery that prevents <code>doc()</code>
     from returning multiple documents per URI.</td>
