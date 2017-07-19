@@ -1,4 +1,4 @@
-Some users may whish to customize XQSync more deeply than allowed by the existing configuration options. This can be done by supplying a property CONFIGURATION_CLASSNAME. This must be a subclass of com.marklogic.ps.xqsync.Configuration, and can extend or override its method implementations.
+Some users may wish to customize XQSync more deeply than allowed by the existing configuration options. This can be done by supplying a property **CONFIGURATION_CLASSNAME**. This must be a subclass of `com.marklogic.ps.xqsync.Configuration`, and can extend or override its method implementations.
 
 For an example subclass, see `com.marklogic.ps.tests.ExampleConfiguration`. A typical implementation might override one or more of these methods:
 
