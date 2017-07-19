@@ -287,17 +287,20 @@ local:lc(doc($URI))
 </tr>
 
 <tr>
-  <td>LOG_FORMATTER</td><td>null</td>
+  <td>LOG_FORMATTER</td>
+  <td>null</td>
   <td>XQSync logs everything on a single line by default.  You can
   specify this property to SimpleFormatter to restore xqsync's
   original 2-line logging format.</td>
 </tr>
 <tr>
-  <td>LOG_LEVEL</td><td>INFO</td>
+  <td>LOG_LEVEL</td>
+  <td>INFO</td>
   <td>java.util.logger.Level at which to log.</td>
 </tr>
 <tr>
-  <td>LOG_HANDLER</td><td>CONSOLE,FILE</td>
+  <td>LOG_HANDLER</td>
+  <td>CONSOLE, FILE</td>
   <td>java.util.logger log handlers with which to log.</td>
 </tr>
 <tr>
